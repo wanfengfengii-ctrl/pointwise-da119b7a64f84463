@@ -1,0 +1,13 @@
+{
+  "release": {
+    "course_id": "试装入门",
+    "width": 5,
+    "height": 2,
+    "required": [[0, 1], [1, 4]],
+    "suggested": [[0, 1], [1, 4]]
+  },
+  "claims": [
+    {"desk_id": "front", "claim_id": "sample-front", "face": "front"},
+    {"desk_id": "back", "claim_id": "sample-back", "face": "back"}
+  ]
+}

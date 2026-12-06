@@ -1,0 +1,10 @@
+{
+  "front": [
+    {"request_id": "front-1", "desk_id": "front", "desk_cell": [0, 1]},
+    {"request_id": "front-2", "desk_id": "front", "desk_cell": [1, 4]}
+  ],
+  "back": [
+    {"request_id": "back-1", "desk_id": "back", "desk_cell": [1, 0]},
+    {"request_id": "back-2", "desk_id": "back", "desk_cell": [0, 3]}
+  ]
+}
